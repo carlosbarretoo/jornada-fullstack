@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minha Jornada Full Stack | ITEAM</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="topo">
+    <div class="wrap topo-inner"><span class="marca">ITEAM <span> / </span> FULL STACK</span><span class="edicao">BOA VISTA · 2026.1</span></div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">PROJETO DIDÁTICO · CAPACITAÇÃO FULL STACK</p>
+      <h1>Minha Jornada <span>Full Stack</span></h1>
+      <p class="lead">Da lógica de programação à entrega de software: uma visão dos conhecimentos que compõem nossa formação.</p>
+      <div class="indicadores">
+        <div><strong id="total-modulos">–</strong><span>Módulos</span></div>
+        <div><strong id="total-horas">–</strong><span>Horas de capacitação</span></div>
+        <div><strong>2026.1</strong><span>Turma</span></div>
+      </div>
+    </section>
+    <section aria-labelledby="trilha-titulo" class="section">
+      <div class="section-head"><p class="eyebrow">01 / PERCURSO</p><h2 id="trilha-titulo">Trilha de aprendizagem</h2></div>
+      <ol class="trilha">
+        <li><span>01–02</span><strong>Fundamentos</strong><small>Lógica e informação</small></li>
+        <li><span>03–06</span><strong>Desenvolvimento</strong><small>Web, back-end e mobile</small></li>
+        <li><span>07–09</span><strong>Programação e dados</strong><small>Python, C++ e SQL</small></li>
+        <li><span>10–11</span><strong>Qualidade e entrega</strong><small>Testes e DevOps</small></li>
+      </ol>
+    </section>
+    <section aria-labelledby="modulos-titulo" class="section">
+      <div class="section-head"><p class="eyebrow">02 / GRADE CURRICULAR</p><h2 id="modulos-titulo">Conheça os módulos</h2></div>
+      <div class="busca"><label for="filtro">Buscar módulo</label><input id="filtro" type="search" placeholder="Ex.: React, SQL, DevOps"></div>
+      <p id="resultado" class="resultado" role="status" aria-live="polite"></p>
+      <div class="cards" id="lista-modulos"></div>
+    </section>
+  </main>
+  <footer><div class="wrap"><p><strong>Minha Jornada Full Stack</strong> · Atividade acadêmica do Módulo 11.</p><p>Fonte: <a href="https://drive.google.com/file/d/1ky9iNyfC0EFMc7sUQGVmF-e2IF3Ekjiv/view">Edital nº 03/2026 do ITEAM — Boa Vista</a>. Página demonstrativa, não oficial.</p></div></footer>
+</body>
+</html>
