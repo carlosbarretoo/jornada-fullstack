@@ -9,7 +9,7 @@ export const modulos = [
   { id: 8, nome: "Linguagem de Programação C++", horas: 40, resumo: "Funções, ponteiros, classes e biblioteca padrão." },
   { id: 9, nome: "Bancos de Dados e SQL", horas: 32, resumo: "Modelagem relacional, consultas, junções e transações." },
   { id: 10, nome: "Testes e Qualidade de Software", horas: 20, resumo: "Testes de unidade, integração, sistema e automação." },
-  { id: 11, nome: "DevOps e Cloud Computing", horas: 32, resumo: "Git, containers, CI/CD, infraestrutura como código e observabilidade." }
+  { id: 11, nome: "DevOps e Cloud Computing", horas: 31, resumo: "Git, containers, CI/CD, infraestrutura como código e observabilidade." }
 ];
 
 export function totalHoras(lista = modulos) {
