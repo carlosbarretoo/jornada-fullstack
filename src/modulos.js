@@ -1,5 +1,5 @@
-export const modulos = [
-  { id: 1, nome: "Lógica de Programação e Algoritmos", horas: 31, resumo: "Algoritmos, variáveis, decisões e repetições." },
+	export const modulos = [
+  { id: 1, nome: "Lógica de Programação e Algoritmos", horas: 32, resumo: "Algoritmos, variáveis, decisões e repetições." },
   { id: 2, nome: "Arquitetura da Informação", horas: 32, resumo: "Organização da informação, navegação, usabilidade e acessibilidade." },
   { id: 3, nome: "Fundamentos de Desenvolvimento Web", horas: 32, resumo: "HTML, CSS, JavaScript e páginas responsivas." },
   { id: 4, nome: "Desenvolvimento Front-end com React", horas: 40, resumo: "Componentes, estado, eventos, rotas e APIs." },
